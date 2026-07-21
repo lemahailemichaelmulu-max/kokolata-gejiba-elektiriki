@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Konkolaataa Geejjiba Elektirikii</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;line-height:1.7;background:#f4f8f5;color:#222}
+header{background:#075e54;color:#fff;padding:18px 5%;position:sticky;top:0;z-index:1000;box-shadow:0 3px 12px #0003}
+header h1{text-align:center;font-size:28px;margin-bottom:12px}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:7px}
+nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:7px}
+nav a:hover{background:#0b8f7f}
+section{padding:60px 7%;text-align:center}
+section h2{color:#075e54;font-size:30px;margin-bottom:20px}
+section p{max-width:850px;margin:0 auto 16px}
+.hero{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(#ffffffe8,#dcf5ebe8)}
+.hero h2{font-size:40px;max-width:850px}
+.hero img{width:90%;max-width:800px;margin:25px 0;border-radius:22px;box-shadow:0 12px 35px #0003}
+.button{display:inline-block;background:#075e54;color:#fff;text-decoration:none;padding:12px 24px;border-radius:8px;margin:8px;font-weight:bold}
+.button:hover{background:#0b8f7f}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:1100px;margin:auto}
+.card{background:#fff;padding:25px 18px;border-radius:15px;box-shadow:0 5px 20px #0002}
+.card h3{color:#075e54;margin:8px 0}
+table{width:95%;max-width:850px;margin:auto;border-collapse:collapse;background:#fff}
+th,td{border:1px solid #ddd;padding:12px;text-align:left}
+th{background:#075e54;color:#fff}
+tr:nth-child(even){background:#f2f2f2}
+#gallery{background:#fff}
+#gallery img{width:95%;max-width:800px;border-radius:20px;box-shadow:0 10px 25px #0003}
+#proposal{background:#e8f5e9}
+#contact{background:#e8f5e9}
+#contact a{color:#075e54;font-weight:bold}
+footer{background:#222;color:#fff;text-align:center;padding:25px}
+@media(max-width:600px){
+header h1{font-size:21px}
+nav{flex-direction:column}
+nav a{text-align:center}
+.hero h2{font-size:28px}
+.hero img{width:98%}
+section{padding:42px 5%}
+section h2{font-size:25px}
+table{width:100%;font-size:14px}
+th,td{padding:9px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🚐 Konkolaataa Geejjiba Elektirikii</h1>
+<nav>
+<a href="#home">Mana</a>
+<a href="#about">Waa'ee Pirojektii</a>
+<a href="#parts">Meeshaalee</a>
+<a href="#technical">Odeeffannoo Teknikaa</a>
+<a href="#budget">Baajata</a>
+<a href="#workplan">Sagantaa Hojii</a>
+<a href="#gallery">Suuraalee</a>
+<a href="#proposal">Proposaala</a>
+<a href="#contact">Nu Qunnamaa</a>
+</nav>
+</header>
+
+<section id="home" class="hero">
+<h2>Konkolaataa Geejjiba Elektirikii Nama 10 Baachuu Danda'u</h2>
+<img src="images/konkolaataa.jpg" alt="Konkolaataa Geejjiba Elektirikii">
+<p>Konkolaataa geejjibaa humna elektirikiitiin hojjetu, nama 10 baachuu danda'u, baasii hojii hir'isuu fi naannoo qulqulluu tiksuuf qophaa'e.</p>
+<a href="#about" class="button">Pirojektii Ilaali</a>
+<a href="proposal.pdf" download class="button">📄 Proposaala Buufadhu</a>
+</section>
+
+<section id="about">
+<h2>Waa'ee Pirojektii</h2>
+<p>Pirojektiin Konkolaataa Geejjiba Elektirikii kun konkolaataa geejjibaa humna elektirikiitiin hojjetu qopheessuuf kan yaadamedha. Konkolaataan kun imaltoota 10 haala mijataa fi nageenya qabuun baachuuf dizaayiniin qophaa'a.</p>
+<p>Kaayyoon isaa fayyadama humna elektirikii babal'isuu, baasii geejjibaa hir'isuu, faalama qilleensaa xiqqeessuu fi kalaqa teknooloojii biyya keessaa jajjabeessuudha.</p>
+</section>
+
+<section id="parts">
+<h2>Meeshaalee Ijoo</h2>
+<div class="cards">
+<div class="card"><h3>🔋 Baatirii Lithium-ion</h3><p>Humna elektirikii kuusa.</p></div>
+<div class="card"><h3>⚙️ Mootora Elektirikii</h3><p>Humna elektirikii gara humna sochii jijjiira.</p></div>
+<div class="card"><h3>🎛️ Motor Controller</h3><p>Humna fi saffisa mootoraa to'ata.</p></div>
+<div class="card"><h3>🛡️ BMS</h3><p>Haala hojii fi nageenya baatirii eega.</p></div>
+<div class="card"><h3>🔌 Charger</h3><p>Baatirii deebisee guuta.</p></div>
+<div class="card"><h3>🛞 Chassis</h3><p>Qaamolee konkolaataa baata.</p></div>
+<div class="card"><h3>🛑 Brake System</h3><p>Konkolaataa nageenyaan dhaaba.</p></div>
+<div class="card"><h3>🧭 Steering System</h3><p>Kallattii konkolaataa geeddara.</p></div>
+<div class="card"><h3>💡 LED Lights</h3><p>Ifa fi mul'ataaf tajaajila.</p></div>
+<div class="card"><h3>🔗 Wiring & Fuse</h3><p>Sirna elektirikii walitti hidha fi eega.</p></div>
+</div>
+</section>
+
+<section id="technical">
+<h2>Odeeffannoo Teknikaa</h2>
+<table>
+<tr><th>Wanta</th><th>Ibsa</th></tr>
+<tr><td>Dandeettii</td><td>Nama 10</td></tr>
+<tr><td>Dheerina</td><td>4.8 meetira</td></tr>
+<tr><td>Bal'ina</td><td>1.9 meetira</td></tr>
+<tr><td>Olka'iinsa</td><td>2.1 meetira</td></tr>
+<tr><td>Mootora</td><td>BLDC, 30–50 kW</td></tr>
+<tr><td>Volteejii Mootoraa</td><td>96–120 V</td></tr>
+<tr><td>Baatirii</td><td>Lithium-ion, 96 V, 150 Ah</td></tr>
+<tr><td>Humna Baatirii</td><td>14.4 kWh</td></tr>
+<tr><td>Saffisa Olaanaa</td><td>80 km/sa'aatii</td></tr>
+<tr><td>Fageenya Chaarjii Tokkoon</td><td>120–150 km</td></tr>
+<tr><td>Balbala</td><td>2</td></tr>
+<tr><td>Taayiroota</td><td>4</td></tr>
+</table>
+</section>
+
+<section id="budget">
+<h2>Baajata Pirojektichaa</h2>
+<p>Baajata waliigalaa pirojektichaa tilmaamame: <strong>Birrii 1,000,000</strong>.</p>
+<table>
+<tr><th>Lakk.</th><th>Meeshaa / Hojii</th><th>Baasii (Birr)</th></tr>
+<tr><td>1</td><td>Baatirii Lithium-ion</td><td>320,000</td></tr>
+<tr><td>2</td><td>Mootora Elektirikii (BLDC)</td><td>180,000</td></tr>
+<tr><td>3</td><td>Motor Controller fi BMS</td><td>95,000</td></tr>
+<tr><td>4</td><td>Chassis fi Body Design</td><td>150,000</td></tr>
+<tr><td>5</td><td>Taayiroota (4) fi Rims</td><td>50,000</td></tr>
+<tr><td>6</td><td>Brake System</td><td>35,000</td></tr>
+<tr><td>7</td><td>Steering System</td><td>30,000</td></tr>
+<tr><td>8</td><td>Wiring, Fuse fi Switches</td><td>25,000</td></tr>
+<tr><td>9</td><td>LED Lights fi Dashboard</td><td>20,000</td></tr>
+<tr><td>10</td><td>Seats (10)</td><td>40,000</td></tr>
+<tr><td>11</td><td>Meeshaalee Walitti Qabuu fi Hojii</td><td>35,000</td></tr>
+<tr><td>12</td><td>Qormaata fi Yaalii</td><td>20,000</td></tr>
+<tr><th colspan="2">Waliigala</th><th>1,000,000</th></tr>
+</table>
+</section>
+
+<section id="workplan">
+<h2>Sagantaa Hojii</h2>
+<table>
+<tr><th>Hojii</th><th>Ji'a 1</th><th>Ji'a 2</th><th>Ji'a 3</th><th>Ji'a 4</th></tr>
+<tr><td>Mata-duree filachuu</td><td>✓</td><td></td><td></td><td></td></tr>
+<tr><td>Odeeffannoo walitti qabuu</td><td>✓</td><td>✓</td><td></td><td></td></tr>
+<tr><td>Dizaayinii qopheessuu</td><td></td><td>✓</td><td>✓</td><td></td></tr>
+<tr><td>Meeshaalee filachuu</td><td></td><td>✓</td><td>✓</td><td></td></tr>
+<tr><td>Walitti qabuu fi ijaaruu</td><td></td><td></td><td>✓</td><td>✓</td></tr>
+<tr><td>Qormaata gaggeessuu</td><td></td><td></td><td></td><td>✓</td></tr>
+<tr><td>Gabaasa xumuraa</td><td></td><td></td><td></td><td>✓</td></tr>
+</table>
+</section>
+
+<section id="gallery">
+<h2>Suuraa Konkolaataa</h2>
+<img src="images/konkolaataa.jpg" alt="Konkolaataa Geejjiba Elektirikii">
+<p>Suuraa dizaayinii Konkolaataa Geejjiba Elektirikii.</p>
+</section>
+
+<section id="proposal">
+<h2>Proposaala Pirojektii</h2>
+<p>Proposaala guutuu pirojektii Konkolaataa Geejjiba Elektirikii dubbisuuf ykn buufachuuf button armaan gadii cuqaasi.</p>
+<a href="proposal.pdf" download class="button">📄 Proposaala Buufadhu</a>
+</section>
+
+<section id="contact">
+<h2>Nu Qunnamaa</h2>
+<p><strong>Qopheessaa:</strong> H/Mikaa'el Muluu</p>
+<p>📞 Bilbila: <a href="tel:0926567886">0926567886</a></p>
+</section>
+
+<footer>
+<p>© 2026 Konkolaataa Geejjiba Elektirikii</p>
+<p>Qopheessaa: H/Mikaa'el Muluu</p>
+</footer>
+
+</body>
+</html>
